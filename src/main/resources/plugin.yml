@@ -1,0 +1,6 @@
+name: domcratepreferences
+version: 0.1.0
+main: net.domcraft.domcratepreferences.DomCratePreferencesPlugin
+api-version: '1.21'
+depend: [ExcellentCrates]
+softdepend: [domsettings]
